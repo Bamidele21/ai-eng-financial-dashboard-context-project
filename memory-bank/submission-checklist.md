@@ -1,6 +1,6 @@
-# Submission Checklist
 
-This checklist maps the assignment rubric to concrete evidence in this repository.
+
+
 
 ## Requirement To Evidence Map
 
