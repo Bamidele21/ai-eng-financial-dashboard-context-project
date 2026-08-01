@@ -1,5 +1,29 @@
 # Current Project Status
 
+## Latest Session Update (2026-07-31, Vercel React Best Practices)
+
+1. Installed and referenced the `vercel-react-best-practices` skill for frontend review tasks.
+2. Audited the frontend app and confirmed it is Vite React (not Next.js), so `next/image` and Next.js metadata API are not applicable in this folder.
+3. Verified no standard `<img>` tags were present in frontend source files, so no image component migration was required.
+4. Updated HTML metadata in `frontend/index.html` by setting a meaningful page title and adding a meta description.
+
+
+## Latest Session Update (2026-07-31)
+
+1. Accessibility pass applied to Home dashboard frontend using local accessibility skill guidance.
+2. Added skip link and keyboard-visible focus states in global styles.
+3. Improved semantic structure in app shell with labeled sections and screen-reader-only headings.
+4. Added live-region behavior for loading states and alert semantics for error messaging.
+5. Marked decorative icons as hidden from assistive tech where appropriate.
+6. Added chart accessibility enhancements: descriptive labeling and hidden textual summaries for screen readers.
+
+
+## Session Follow-up Actions
+
+1. Upgrade local Node runtime to meet Vite requirement (`20.19+` or `22.12+`).
+2. Reinstall frontend dependencies to resolve optional native binding installation issue.
+3. Run full frontend build and optional automated accessibility audit (Lighthouse/axe) after environment fix.
+
 ## Implemented Capabilities
 
 1. Backend exposes health and multiple metrics endpoints, including summary, top categories, comparison, alerts, and B2B/B2C scoped views.
