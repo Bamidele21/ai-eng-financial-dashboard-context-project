@@ -72,7 +72,7 @@ export function ProfitPercentChart({ data, loading }: ProfitPercentChartProps) {
     : 0
 
   return (
-    <Card className="border-border/60">
+    <Card className="group border-border/60 transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-border hover:ring-[3px] hover:ring-sky-400/60 hover:shadow-[0_0_0_1px_rgba(56,189,248,0.45),0_18px_38px_rgba(2,132,199,0.22)] motion-reduce:transform-none motion-reduce:transition-none">
       <CardHeader className="pb-4">
         <CardTitle id={titleId} className="text-base font-semibold">Profit Margin %</CardTitle>
         <CardDescription id={descriptionId}>Monthly profit as a percentage of total income</CardDescription>

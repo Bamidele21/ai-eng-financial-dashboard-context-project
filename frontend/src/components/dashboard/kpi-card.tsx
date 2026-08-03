@@ -50,13 +50,22 @@ export function KPICard({ label, value, helperText, icon: Icon, variant, loading
   }
 
   return (
-    <Card className="border-border/60 hover:border-border transition-colors" role="article">
+    <Card
+      className="group border-border/60 transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-border hover:ring-[3px] hover:ring-sky-400/60 hover:shadow-[0_0_0_1px_rgba(56,189,248,0.45),0_18px_38px_rgba(2,132,199,0.22)] motion-reduce:transform-none motion-reduce:transition-none"
+      role="article"
+    >
       <CardContent className="p-6 flex flex-col gap-4">
         <div className="flex items-center justify-between">
           <span className="text-sm font-medium text-muted-foreground tracking-wide uppercase text-pretty">
             {label}
           </span>
-          <span aria-hidden="true" className={cn('p-1.5 rounded-lg', styles.badge)}>
+          <span
+            aria-hidden="true"
+            className={cn(
+              'p-1.5 rounded-lg transition-transform duration-300 ease-out group-hover:scale-105 motion-reduce:transform-none motion-reduce:transition-none',
+              styles.badge,
+            )}
+          >
             <Icon size={16} className={styles.icon} />
           </span>
         </div>
